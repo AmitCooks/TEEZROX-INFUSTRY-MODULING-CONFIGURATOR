@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TEEZROX INDUSTRIAL CONFIGURE — Configure. Visualise. Specify. Request.</title>
+  <meta name="description" content="Offline industrial machinery configurator, catalogue and quotation generator. Demonstration platform by TEEZROX CORPORATION.">
+  <link rel="icon" type="image/svg+xml" href="assets/images/logo.svg">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/configurator.css">
+  <link rel="stylesheet" href="assets/css/print.css">
+</head>
+<body>
+  <div id="app">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#/dashboard" aria-label="TEEZROX Corporation home">
+        <img class="brand-logo" src="assets/images/logo.svg" alt="TEEZROX logo">
+        <span class="brand-text">
+          <span class="brand-name">TEEZROX</span>
+          <span class="brand-sub">CORPORATION</span>
+        </span>
+      </a>
+      <div class="brand-app">
+        <span class="brand-app-name">INDUSTRIAL CONFIGURE</span>
+        <span class="brand-tag">Configure. Visualise. Specify. Request.</span>
+      </div>
+      <div class="demo-pill" title="This build uses demonstration data only">
+        <span class="pulse-dot"></span> DEMO MODE <span class="demo-pill-sub">demonstration data</span>
+      </div>
+      <nav class="nav" id="nav" aria-label="Main navigation"></nav>
+      <div class="side-foot">
+        <div class="side-foot-row"><span class="offline-dot"></span> Offline ready · Local storage</div>
+        <div class="side-foot-row side-foot-dim">TEEZROX Industrial Systems — Demonstration Catalogue</div>
+        <div class="side-foot-row side-foot-dim">v1.0 · Single-page application</div>
+      </div>
+    </aside>
+
+    <div class="main">
+      <header class="topbar">
+        <button class="tb-menu" id="tb-menu" aria-label="Toggle navigation" title="Toggle navigation">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+        <div class="tb-title-wrap">
+          <div class="tb-crumb" id="tb-crumb">TEEZROX INDUSTRIAL CONFIGURE</div>
+          <h1 class="tb-title" id="tb-title">Dashboard</h1>
+        </div>
+        <div class="tb-right">
+          <span class="tb-chip" id="tb-currency" title="Display currency">INR</span>
+          <span class="tb-chip tb-chip-dim" id="tb-date"></span>
+          <span class="tb-demo">DEMO MODE</span>
+        </div>
+      </header>
+      <main id="view" class="view" tabindex="-1"></main>
+    </div>
+  </div>
+
+  <div id="modal-root"></div>
+  <div id="toast-root" aria-live="polite"></div>
+  <div id="print-root" aria-hidden="true"></div>
+
+  <script src="assets/js/utilities.js"></script>
+  <script src="assets/js/drawings.js"></script>
+  <script src="assets/js/pricing.js"></script>
+  <script src="assets/js/catalogue-data.js"></script>
+  <script src="assets/js/catalogue-products-a.js"></script>
+  <script src="assets/js/catalogue-products-b.js"></script>
+  <script src="assets/js/database.js"></script>
+  <script src="assets/js/catalogue.js"></script>
+  <script src="assets/js/configurator.js"></script>
+  <script src="assets/js/customers.js"></script>
+  <script src="assets/js/quotation-print.js"></script>
+  <script src="assets/js/quotation.js"></script>
+  <script src="assets/js/settings.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
